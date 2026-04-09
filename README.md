@@ -1,6 +1,6 @@
 # API Testing Project - Game Leaderboard API
 
-[![API Test Suite](https://github.com/YOUR_USERNAME/api-testing-project/actions/workflows/api-tests.yml/badge.svg)](https://github.com/YOUR_USERNAME/api-testing-project/actions/workflows/api-tests.yml)
+[![API Test Suite](https://github.com/ioanadaria/api-testing-project/actions/workflows/api-tests.yml/badge.svg)](https://github.com/ioanadaria/api-testing-project/actions/workflows/api-tests.yml)
 
 ## 📋 Overview
 
